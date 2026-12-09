@@ -6,9 +6,7 @@ Region-level, verifiable evidence for question answering over research documents
 - **Independent verification.** The reader and the verifier are deliberately different models, so no model grades its own output.
 - **Abstention.** A confidence gate withholds weak claims instead of displaying them.
 
-<img width="1238" height="664" alt="image" src="https://github.com/user-attachments/assets/4e040cfc-b79d-45a6-8ab0-720cb1fb7111" />
-<img width="1227" height="703" alt="image" src="https://github.com/user-attachments/assets/ff40cb86-b85e-4d3c-ae6c-7815899902ba" />
-<img width="1227" height="703" alt="image" src="https://github.com/user-attachments/assets/118b0c36-52aa-4225-a3d6-4b87a78f65c5" />
+
 
 ---
 
